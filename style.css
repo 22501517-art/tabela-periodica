@@ -1,0 +1,102 @@
+h1 {
+    font-family:cursive;
+    font-size: 5em;
+    text-align: center;
+    margin-bottom: 20px
+    ;}
+
+.elemento
+ {
+    height: 60px;
+    width: 60px;
+    border: 1px;
+    color: black;
+    border: 1px solid black;
+}
+.vazio
+ {
+    height: 60px;
+    width: 60px;
+    border: 1px;
+    color: black;
+}
+.numeroAtomico
+{
+    font-size: 0.7em;
+    position:elative;
+    top: -50px;
+    left: 5px;
+}
+.simbolo
+{
+    font-size: 1.5em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.informacao
+{
+    font-size: 0.7em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.naometais
+{
+    background-color: #09ff00;
+}
+.Alcalinos 
+{
+    background-color: #ff4800;
+}
+.terrosos
+{
+    background-color: #ffeb00;
+}
+.transicao
+{
+    background-color: #ff0080;
+}
+.outrosmetais
+{
+    background-color: #1a3535;
+}
+.semimetais
+{
+    background-color: #1d8f63;
+}
+.halogênios
+{
+    background-color: #c71533;
+}
+.gasesnobres
+{
+    background-color: #3d3e94;
+}
+.fundo
+{
+    background-color: #f0b695;
+        display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Lantanídeos
+{
+    background-color: #d07ed8;
+}
+.Actinídios
+{
+    background-color: #7f9692;
+}
+.Listahorizontal
+{
+    display: flex;
+    list-style: none;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    gap: 10px;
+}  
+
